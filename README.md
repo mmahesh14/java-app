@@ -36,7 +36,7 @@ To run the JAR file:
 nohup java -jar target/krishna-devops-training-0.0.1-SNAPSHOT.jar &
 ```
 
-The application will start on port 8082 by default.
+The application will start on port 8081 by default.
 
 ## Troubleshooting
 
